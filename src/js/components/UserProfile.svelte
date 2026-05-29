@@ -1,6 +1,6 @@
 <script lang="ts">
   import InlineField from "./InlineField.svelte";
-  import { useInlineEdit } from "../../components/useInlineEdit.svelte";
+  import { useInlineEdit } from "../../components/useInlineEdit.svelte.ts";
 
   const user = {
     name: "Jane Doe",
